@@ -14,6 +14,7 @@ export function Shell({ children }: { children: ReactNode }) {
     { href: "/import", label: "Import Data", icon: FileDown },
     { href: "/survival", label: "Survival", icon: ShieldAlert },
     { href: "/earnings", label: "Rapporter", icon: CalendarDays },
+    { href: "/cross-asset", label: "Index & råvaror", icon: LineChart },
   ];
 
   return (
@@ -77,7 +78,7 @@ export function Shell({ children }: { children: ReactNode }) {
           <div className="text-xs text-muted-foreground font-mono">
             System: ONLINE
             <br />
-            Market: NASDAQ STO
+            Markets: OMXS30 / NDX / råvaror
           </div>
         </div>
       </aside>
