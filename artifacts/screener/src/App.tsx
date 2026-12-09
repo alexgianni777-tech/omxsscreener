@@ -9,6 +9,7 @@ import { Import } from './pages/import';
 import { Candidates } from './pages/candidates';
 import { Survival } from './pages/survival';
 import { Earnings } from './pages/earnings';
+import { CrossAsset } from './pages/cross-asset';
 import { Loader2, Lock } from 'lucide-react';
 
 const queryClient = new QueryClient({
@@ -75,6 +76,7 @@ function LoginGate() {
         <Route path="/candidates" component={Candidates} />
         <Route path="/survival" component={Survival} />
         <Route path="/earnings" component={Earnings} />
+        <Route path="/cross-asset" component={CrossAsset} />
         <Route component={NotFound} />
       </Switch>
     </Shell>
